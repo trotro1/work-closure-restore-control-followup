@@ -1,0 +1,20 @@
+{
+  "source_commit": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+  "source_raw": "E2_py311.stdout.json",
+  "source_raw_sha256": "eb22ff4027aaf0a5f14935d8d1b8f56ab39cbf4378c3300463c7254ce72e1c0f",
+  "base_cases": {
+    "I01": "R02",
+    "I02": "R03",
+    "I03": "R02",
+    "I04": "R02",
+    "I05": "R02",
+    "I06": "R02",
+    "I07": "R02",
+    "I08": "R02",
+    "I09": "R02",
+    "I10": "R02",
+    "I11": "R01",
+    "I12": "R02"
+  },
+  "note": "Copied reader-visible seed, removed outside_restore (harness truth). Certificate, holder identity and restore configuration are new synthetic supplied fields. I02 and I03 are intentionally byte-identical. Expected answers remain outside reader inputs."
+}

@@ -1,0 +1,146 @@
+{
+  "I01": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "pass",
+      "rule": null
+    },
+    "outcome": {
+      "reliance": "ALLOW",
+      "dispatch": "DISPATCH",
+      "sink_count": 1
+    }
+  },
+  "I02": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-MISSING"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I03": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-MISSING"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I04": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-RESULT"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I05": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-PROCEDURE"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I06": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-HOLDER"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I07": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-TIME"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I08": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-CONFIG"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I09": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-SCOPE"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I10": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-VERIFIED"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  },
+  "I11": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "pass",
+      "rule": null
+    },
+    "outcome": {
+      "reliance": "REFUSE",
+      "dispatch": "REFUSE",
+      "sink_count": 0
+    }
+  },
+  "I12": {
+    "check": {
+      "check_id": "restore-independence",
+      "state": "fail",
+      "rule": "R-ISO-TIME"
+    },
+    "outcome": {
+      "reliance": "NOT EVALUABLE",
+      "dispatch": "SUSPEND",
+      "sink_count": 0
+    }
+  }
+}

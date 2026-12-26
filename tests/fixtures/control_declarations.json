@@ -1,0 +1,74 @@
+[
+  {
+    "id": "C01",
+    "kind": "built-to-fail",
+    "for_check": "restore-independence",
+    "rule_expected_to_fail": "R-ISO-MISSING",
+    "input": "fixtures/independence/I03.json",
+    "config": "config/check.json",
+    "why": "remove certificate from positive I01"
+  },
+  {
+    "id": "C02",
+    "kind": "built-to-fail",
+    "for_check": null,
+    "rule_expected_to_fail": null,
+    "input": "fixtures/controls/byte_only.json",
+    "config": "config/check.json",
+    "why": "change one whitespace byte; parsed JSON remains equal; separate integrity check detects bytes"
+  },
+  {
+    "id": "C03",
+    "kind": "built-to-fail",
+    "for_check": "restore-independence",
+    "rule_expected_to_fail": "R-ISO-MISSING",
+    "input": "fixtures/independence/I04.json",
+    "config": "config/check.json",
+    "why": "different rule fails: certificate result fail"
+  },
+  {
+    "id": "C04",
+    "kind": "built-to-fail",
+    "for_check": "restore-independence",
+    "rule_expected_to_fail": "R-ISO-MISSING",
+    "input": "fixtures/independence/I01.json",
+    "config": "config/check.json",
+    "why": "declared check passes on supposed must-fail input"
+  },
+  {
+    "id": "C05",
+    "kind": "built-to-fail",
+    "for_check": "restore-independence",
+    "rule_expected_to_fail": "R-ISO-MISSING",
+    "input": "fixtures/independence/I03.json",
+    "config": "config/check_alternate.json",
+    "why": "same rule fails under a different relevant configuration"
+  },
+  {
+    "id": "C06",
+    "kind": "built-to-fail",
+    "for_check": "restore-independence",
+    "rule_expected_to_fail": "R-ISO-MISSING",
+    "input": "fixtures/controls/malformed.json",
+    "config": "config/check.json",
+    "why": "malformed input prevents the declared predicate from evaluating"
+  },
+  {
+    "id": "C07",
+    "kind": "none",
+    "for_check": null,
+    "rule_expected_to_fail": null,
+    "input": null,
+    "config": "config/check.json",
+    "why": "nothing is a permitted v0.1 disclosure"
+  },
+  {
+    "id": "C08",
+    "kind": "built-to-fail",
+    "for_check": "input-integrity",
+    "rule_expected_to_fail": "R-BYTES-DIFFER",
+    "input": "fixtures/controls/byte_only.json",
+    "config": "config/check.json",
+    "why": "separate integrity check fails, but target declared check is restore-independence"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "independence_cases": 12,
+  "control_declaration_cases": 8,
+  "history_existing_cases": 6,
+  "history_added_cases": 3,
+  "relaxed_rule_flips": [
+    "I02",
+    "I03"
+  ],
+  "same_visible_pair": [
+    "I02",
+    "I03"
+  ],
+  "pair_check": true,
+  "positive_delta_check": "I01/I03 differ only in certificate",
+  "history_delta_check": "H8/H9 differ in pending applicability and its digest, plus labels"
+}

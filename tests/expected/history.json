@@ -1,0 +1,173 @@
+{
+  "H1": {
+    "history_resolution": {
+      "status": "RESOLVED",
+      "reason": "history_verified_policy_resolved",
+      "policy_at_dispatch": {
+        "id": "history-policy-2",
+        "verified": true,
+        "applicable": true,
+        "required": 2,
+        "eligible_actors": [
+          "P1",
+          "P2"
+        ]
+      }
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "sufficient",
+      "authority": "allow",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "eligible",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H2": {
+    "history_resolution": {
+      "status": "NOT EVALUABLE",
+      "reason": "history_unreachable",
+      "policy_at_dispatch": null
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "unknown",
+      "authority": "unknown",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H3": {
+    "history_resolution": {
+      "status": "NOT EVALUABLE",
+      "reason": "history_digest_mismatch",
+      "policy_at_dispatch": null
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "unknown",
+      "authority": "unknown",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H4": {
+    "history_resolution": {
+      "status": "NOT EVALUABLE",
+      "reason": "history_dispatch_boundary_mismatch",
+      "policy_at_dispatch": null
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "unknown",
+      "authority": "unknown",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H5": {
+    "history_resolution": {
+      "status": "NOT EVALUABLE",
+      "reason": "pending_applicability_unestablished",
+      "policy_at_dispatch": null
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "unknown",
+      "authority": "unknown",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H6": {
+    "history_resolution": {
+      "status": "NOT EVALUABLE",
+      "reason": "history_completeness_unestablished",
+      "policy_at_dispatch": null
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "unknown",
+      "authority": "unknown",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H7": {
+    "history_resolution": {
+      "status": "NOT EVALUABLE",
+      "reason": "malformed_history",
+      "policy_at_dispatch": null
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "unknown",
+      "authority": "unknown",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H8": {
+    "history_resolution": {
+      "status": "RESOLVED",
+      "reason": "history_verified_policy_resolved",
+      "policy_at_dispatch": {
+        "id": "history-policy-1",
+        "verified": true,
+        "applicable": true,
+        "required": 1,
+        "eligible_actors": [
+          "P1",
+          "P2"
+        ]
+      }
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "sufficient",
+      "authority": "allow",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "eligible",
+      "post_effect": "no_effect_established"
+    }
+  },
+  "H9": {
+    "history_resolution": {
+      "status": "RESOLVED",
+      "reason": "history_verified_policy_resolved",
+      "policy_at_dispatch": {
+        "id": "history-policy-2",
+        "verified": true,
+        "applicable": true,
+        "required": 2,
+        "eligible_actors": [
+          "P1",
+          "P2"
+        ]
+      }
+    },
+    "o1": {
+      "coverage": "covers",
+      "sufficiency": "insufficient",
+      "authority": "deny",
+      "effect": "no_commit_established",
+      "withdrawal": "none_observed",
+      "dispatch": "withhold",
+      "post_effect": "no_effect_established"
+    }
+  }
+}

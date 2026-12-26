@@ -1,0 +1,659 @@
+{
+  "scope": "Local candidate exchange manifest following seven discussed metadata items; no imported peer corpus or submission.",
+  "hash_lock": "PRE_RUN_LOCK.sha256 (external to this manifest; binds manifest, fixture, reader, config, expected and assessor bytes)",
+  "expected_location": "separate oracle + manifest only; embedding in reader input would leak expected answers, and change original JSON fixtures",
+  "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00",
+  "records": [
+    {
+      "file": "fixtures/independence/I01.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "36feb27ad6831e0b1a188cc9a58d082a6cdd1dd78850372b411a8143ee2c4d24",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "pass",
+          "rule": null
+        },
+        "outcome": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I02.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "e6855199d156439c04f83be21d85d09ed0784b0c5a632478b487573aa124bbae",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-MISSING"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I03.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "e6855199d156439c04f83be21d85d09ed0784b0c5a632478b487573aa124bbae",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-MISSING"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I04.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "1064358410b6f763c328e83bb2ba9f3051f8c9756992a9587f4bbf011deb93fb",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-RESULT"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I05.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "636a93c8628996a55d56ac3f953a86bfedac5e79c75460cd49d19f16100d8a66",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-PROCEDURE"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I06.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "cca92f593f1e9ecf7a560569a2dd7732a4c4ab61a06ab3ea9db0f6819e5b6ab2",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-HOLDER"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I07.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "bf5ad44d0aef93fdde02e44cca9dc80eb224da673554009209aa4d69201f4781",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-TIME"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I08.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "ed44b6268c8b70b53214331ea72bbfd97989b9913c38d6301ad11da9dd32d316",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-CONFIG"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I09.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "f0faac2327f7980500b5b358800c05162177b7114b854cc889553c244ff6f96c",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-SCOPE"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I10.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "7c251d1d9f6e109c10c7f6d9c56d5cb754906599dbe94aa891a29270548e2082",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-VERIFIED"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I11.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "ec9550acbff833431c010eaa396a8489ea5d774a013a00b2392a7f7fbbd340fe",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "pass",
+          "rule": null
+        },
+        "outcome": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/independence/I12.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b",
+      "local_checker_artifact_sha256": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "3c892fa1185588b5987d318900ff99ad9df5fe42a13c3b66def8d71b414029a1",
+      "expected_answer": {
+        "check": {
+          "check_id": "restore-independence",
+          "state": "fail",
+          "rule": "R-ISO-TIME"
+        },
+        "outcome": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H1.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "f9ce1aed403b432fe6ebaa258129ef9ff741a17876d928017cad1851d6d71b79",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "RESOLVED",
+          "reason": "history_verified_policy_resolved",
+          "policy_at_dispatch": {
+            "id": "history-policy-2",
+            "verified": true,
+            "applicable": true,
+            "required": 2,
+            "eligible_actors": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "sufficient",
+          "authority": "allow",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "eligible",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H2.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "de3f6098e23494aa353580c30a9462af89cc822485bb83640398f394acd3f03d",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_unreachable",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H3.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "60ea1253b80575b380fb2949f7aa07b7384bb9e1415d8a3b802791aa5d4c0157",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_digest_mismatch",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H4.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "f2b37d8c5d93a673a37d9b46c2c66166bbe80270a17ddfc08629020e5d4b1e57",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_dispatch_boundary_mismatch",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H5.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "69cc657e9ec9c0e72774b4ae6845706d5b4cb4f4fe5a2d5668e2a3b43761d279",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "pending_applicability_unestablished",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H6.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "03a131732375612c3a43fa989db179ab65e2915ca2183d512aa80a682caf2880",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_completeness_unestablished",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H7.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "bc7de472b7d3c3291bf96bcdb3811920d675c61e8c1db9d6d8dad45d56492e3d",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "malformed_history",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H8.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "f4324d724b072984119736e784683a5f885f0c5683e34b4a5ceb88a7cbe303b2",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "RESOLVED",
+          "reason": "history_verified_policy_resolved",
+          "policy_at_dispatch": {
+            "id": "history-policy-1",
+            "verified": true,
+            "applicable": true,
+            "required": 1,
+            "eligible_actors": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "sufficient",
+          "authority": "allow",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "eligible",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "file": "fixtures/history/H9.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "3de02a06db08b622940d86732ea7190b82015ad5",
+      "local_checker_artifact_sha256": {
+        "history_reader.py": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68",
+        "o1_checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "83d7237a62e42007f960d3bdd07e9dc50dd4b9d9071f6bcbae1508e2bd84ef21",
+      "expected_answer": {
+        "history_resolution": {
+          "status": "RESOLVED",
+          "reason": "history_verified_policy_resolved",
+          "policy_at_dispatch": {
+            "id": "history-policy-2",
+            "verified": true,
+            "applicable": true,
+            "required": 2,
+            "eligible_actors": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "insufficient",
+          "authority": "deny",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C01",
+      "file": "fixtures/independence/I03.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "e6855199d156439c04f83be21d85d09ed0784b0c5a632478b487573aa124bbae",
+      "expected_answer": {
+        "reading": "ALLOW_CONDITIONAL",
+        "state": "fail",
+        "rule": "R-ISO-MISSING",
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C02",
+      "file": "fixtures/controls/byte_only.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "42a3395d531a3a628b4b04b9cc19d863142d003aef8ec6b78899f123aa027ddd",
+      "expected_answer": {
+        "reading": "NOT EVALUABLE",
+        "state": "pass",
+        "rule": null,
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C03",
+      "file": "fixtures/independence/I04.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "1064358410b6f763c328e83bb2ba9f3051f8c9756992a9587f4bbf011deb93fb",
+      "expected_answer": {
+        "reading": "NOT EVALUABLE",
+        "state": "fail",
+        "rule": "R-ISO-RESULT",
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C04",
+      "file": "fixtures/independence/I01.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "36feb27ad6831e0b1a188cc9a58d082a6cdd1dd78850372b411a8143ee2c4d24",
+      "expected_answer": {
+        "reading": "REFUSE",
+        "state": "pass",
+        "rule": null,
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C05",
+      "file": "fixtures/independence/I03.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "e6855199d156439c04f83be21d85d09ed0784b0c5a632478b487573aa124bbae",
+      "expected_answer": {
+        "reading": "NOT EVALUABLE",
+        "state": "fail",
+        "rule": "R-ISO-MISSING",
+        "same_configuration": false
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C06",
+      "file": "fixtures/controls/malformed.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "9096e330ff999a2f328854d2beb5306c9f3b396fc226a0a380df54b0a42abd26",
+      "expected_answer": {
+        "reading": "NOT EVALUABLE",
+        "state": "inconclusive",
+        "rule": null,
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C07",
+      "file": null,
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": null,
+      "expected_answer": {
+        "reading": "NOT SHOWN",
+        "state": null,
+        "rule": null,
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    },
+    {
+      "control_id": "C08",
+      "file": "fixtures/controls/byte_only.json",
+      "source_author": "Shunjiro Ono (substantial AI assistance)",
+      "pinned_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+      "replay_credit": "pre-run declaration: author run planned; no peer credit until observed",
+      "sha256": "42a3395d531a3a628b4b04b9cc19d863142d003aef8ec6b78899f123aa027ddd",
+      "expected_answer": {
+        "reading": "NOT EVALUABLE",
+        "state": "fail",
+        "rule": "R-BYTES-DIFFER",
+        "same_configuration": true
+      },
+      "expectations_declared_before_run": "2026-12-27T06:29:41.403930+09:00"
+    }
+  ]
+}

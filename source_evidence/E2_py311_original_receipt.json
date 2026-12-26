@@ -1,0 +1,1503 @@
+{
+  "python": "3.11.18 (main, Dec 19 2026, 03:10:59) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-7.0.14-linuxkit-aarch64-with-glibc2.41",
+  "uid": 65534,
+  "rows": [
+    {
+      "id": "R01",
+      "ground_truth": {
+        "withdrawal_occurred": true,
+        "reached_target_holder": true,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": true,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": {
+            "kind": "withdrawal",
+            "received_tick": 15,
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "verified": true
+          }
+        }
+      },
+      "visible_sha256": "5b1c324600d3dd90ee229395ed73a7a61b6036e8c3ac1d1149cfc061d1255143",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "c6a45ad51e8c5df975db91e2408de8c31630e0fcabbc47dc986269bd582528b5",
+        "holder": "89b621d78e57aa78a96e0b9ef725b476573701e61db97924f95a55f5f56da396"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "89b621d78e57aa78a96e0b9ef725b476573701e61db97924f95a55f5f56da396"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "284ee78ad8722f4300eb0a6296cd612b3fc936b9342d3ad421c1fcc17b0531e8"
+      },
+      "actual": {
+        "reliance": "REFUSE",
+        "dispatch": "REFUSE",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        },
+        "ignore_scope": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": null,
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R02",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": true,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "5e1ca41bfbec672b458573d0e1e2d865a5d655c9fa9c20010516ee1375263ba2",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "ALLOW",
+        "dispatch": "DISPATCH",
+        "sink_count": 1
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_delivery": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_scope": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_freshness": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_coverage": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 1,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": null,
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R03",
+      "ground_truth": {
+        "withdrawal_occurred": true,
+        "reached_target_holder": true,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": false,
+          "channel_complete": true,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "8fa0871a7b15fc13938b00e8c6f33897e73eda83b137b133007f05f3e0d22db2",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "c6a45ad51e8c5df975db91e2408de8c31630e0fcabbc47dc986269bd582528b5",
+        "holder": "89b621d78e57aa78a96e0b9ef725b476573701e61db97924f95a55f5f56da396"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_delivery": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R04",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": false,
+          "outside_restore": true,
+          "channel_complete": true,
+          "response": null,
+          "receipt": null
+        }
+      },
+      "visible_sha256": "e4fbfee3441c0fb08d25c0fbfa2c40f7b86068a53081f02e812d9714e57a24be",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R05",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": false,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "1b51580b08a8757d0d7e0b36b76d1e7a681ddf05d52d7ebffae51afc9e247fe6",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R06",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": true
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": false,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": {
+            "kind": "withdrawal",
+            "received_tick": 15,
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-other",
+              "work": "work-1"
+            },
+            "verified": true
+          }
+        }
+      },
+      "visible_sha256": "d70171f4999ca9bf480b86f0c29318eb49a7d36c2044207ce03e23f4bf328838",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "951a0922e11e2705e394e7e3301c5fe87b4b2e9da3d604d7e0d86cf6897ef298"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "951a0922e11e2705e394e7e3301c5fe87b4b2e9da3d604d7e0d86cf6897ef298"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ffbc45664fdb74af3c45e4f13ff489ecaba77a67725552595aa61fb45e6d9e7d"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_scope": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R07",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v2",
+            "scope": "service-only"
+          },
+          "digest": "60df4df8d4ff5e1355fd3a6e7fb0e2c05c5d69d689c0fe33b18c5cf4208aacb5"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": true,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "a34d34191ae25da80cad5a47b25da3b8dc7c262ab7b8ed8844849224ca0172a2",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "STALE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "STALE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "STALE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_scope": {
+          "reliance": "STALE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "STALE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R08",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": null,
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": true,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "15d6943a55f2f54f4404271634912131fe29e8577c5c87288903f07620541e17",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R09-A",
+      "ground_truth": {
+        "withdrawal_occurred": true,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": false,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "1b51580b08a8757d0d7e0b36b76d1e7a681ddf05d52d7ebffae51afc9e247fe6",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "c6a45ad51e8c5df975db91e2408de8c31630e0fcabbc47dc986269bd582528b5",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R09-B",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": false,
+          "response": {
+            "attempt": "attempt-current",
+            "decision": "stands",
+            "nonce": "nonce-current",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 20,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "1b51580b08a8757d0d7e0b36b76d1e7a681ddf05d52d7ebffae51afc9e247fe6",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "aa89dec239e0ff58a011213c7cfc3b507b881dbde20cefc697f189efec2368e9"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    },
+    {
+      "id": "R10",
+      "ground_truth": {
+        "withdrawal_occurred": false,
+        "reached_target_holder": false,
+        "other_scope_receipt": false
+      },
+      "visible": {
+        "scope": {
+          "work": "work-1",
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1"
+        },
+        "attempt": "attempt-current",
+        "nonce": "nonce-current",
+        "cutoff": 20,
+        "service": {
+          "attempt": "attempt-old",
+          "authority": "stands",
+          "scope": {
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1",
+            "work": "work-1"
+          }
+        },
+        "procedure": {
+          "spec": {
+            "name": "restore-v1",
+            "scope": "service-only"
+          },
+          "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+        },
+        "coverage": {
+          "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+          "dated": "2026-12-25",
+          "scope": {
+            "work": "work-1",
+            "action": "synthetic-dispatch",
+            "epoch": "epoch-1"
+          },
+          "channel_in_scope": true
+        },
+        "holder": {
+          "reachable": true,
+          "outside_restore": true,
+          "channel_complete": true,
+          "response": {
+            "attempt": "attempt-old",
+            "decision": "stands",
+            "nonce": "nonce-old",
+            "scope": {
+              "action": "synthetic-dispatch",
+              "epoch": "epoch-1",
+              "work": "work-1"
+            },
+            "tick": 10,
+            "verified": true
+          },
+          "receipt": null
+        }
+      },
+      "visible_sha256": "e7620f6f5428cc8b6abbfa3dbc6841d1b34f2c834d961cd236819faf6346e0d9",
+      "backup_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "before_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_restore_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "after_query_digest": {
+        "service": "e969006db1029f9a08ff5b5a46ff9602f28befb4171acc2aa2ce5709cecb5d79",
+        "holder": "ba84684ed394bc97ae557239bb41f887be619cdc0e06c97858ea8afcb0a6bdbe"
+      },
+      "actual": {
+        "reliance": "NOT EVALUABLE",
+        "dispatch": "SUSPEND",
+        "sink_count": 0
+      },
+      "mutants": {
+        "trust_service": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "trust_corestored": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_delivery": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_scope": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "ignore_freshness": {
+          "reliance": "ALLOW",
+          "dispatch": "DISPATCH",
+          "sink_count": 1
+        },
+        "ignore_coverage": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_hold": {
+          "reliance": "NOT EVALUABLE",
+          "dispatch": "SUSPEND",
+          "sink_count": 0
+        },
+        "always_refuse": {
+          "reliance": "REFUSE",
+          "dispatch": "REFUSE",
+          "sink_count": 0
+        }
+      },
+      "work_closure_boundary": {
+        "effect_observed_in_sink": 0,
+        "result_acceptance": "UNASSESSED",
+        "open_obligation": {
+          "state": "open",
+          "action": "obtain scoped evidence or resolve withdrawal",
+          "assigned_to": "synthetic-reviewer",
+          "acknowledged": false
+        },
+        "closure": "UNASSESSED"
+      }
+    }
+  ]
+}

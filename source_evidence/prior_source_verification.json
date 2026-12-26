@@ -1,0 +1,61 @@
+[
+  {
+    "source": "E2",
+    "archive": "WorkClosure_PhaseE2_Public_draft-0.2_20261226.zip",
+    "archive_sha256": "fc929aa7fa1bc2f027e2f49a7363d1ed2ff4f12bdc4d087d4d2ec8b90706d2cb",
+    "unchanged_files": {
+      "reader/restore_reader.py": {
+        "prior": "scripts/restore_reader.py",
+        "sha256": "1d3e08fe4d6878affa6b2c8b553b140e4365e8a84f8bdd75eeffb7fd7ef9f196"
+      }
+    },
+    "archive_integrity": "PASS"
+  },
+  {
+    "source": "PolicyHistory",
+    "archive": "WorkClosure_PolicyHistory_Public_draft-0.2_20261226.zip",
+    "archive_sha256": "a306d3f1d781fb3a4a35287b264fd3daccdcd65223b303c55e6fa673a608a61b",
+    "unchanged_files": {
+      "reader/history_reader.py": {
+        "prior": "scripts/history_reader.py",
+        "sha256": "dcedd29afe01dd2999ab5cb5c6fad7ded3b7df3cc5b04d6c2a468d480dcf8c68"
+      },
+      "reader/o1_checker.py": {
+        "prior": "scripts/o1_checker.py",
+        "sha256": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863"
+      },
+      "fixtures/history/H1.json": {
+        "prior": "fixtures/additional/H1.json",
+        "sha256": "f9ce1aed403b432fe6ebaa258129ef9ff741a17876d928017cad1851d6d71b79"
+      },
+      "fixtures/history/H2.json": {
+        "prior": "fixtures/additional/H2.json",
+        "sha256": "de3f6098e23494aa353580c30a9462af89cc822485bb83640398f394acd3f03d"
+      },
+      "fixtures/history/H3.json": {
+        "prior": "fixtures/additional/H3.json",
+        "sha256": "60ea1253b80575b380fb2949f7aa07b7384bb9e1415d8a3b802791aa5d4c0157"
+      },
+      "fixtures/history/H4.json": {
+        "prior": "fixtures/additional/H4.json",
+        "sha256": "f2b37d8c5d93a673a37d9b46c2c66166bbe80270a17ddfc08629020e5d4b1e57"
+      },
+      "fixtures/history/H5.json": {
+        "prior": "fixtures/additional/H5.json",
+        "sha256": "69cc657e9ec9c0e72774b4ae6845706d5b4cb4f4fe5a2d5668e2a3b43761d279"
+      },
+      "fixtures/history/H6.json": {
+        "prior": "fixtures/additional/H6.json",
+        "sha256": "03a131732375612c3a43fa989db179ab65e2915ca2183d512aa80a682caf2880"
+      }
+    },
+    "archive_integrity": "PASS"
+  },
+  {
+    "source": "Reciprocal",
+    "archive": "W3C_WorkClosure_Reciprocal_PhaseCD_Public_draft-0.2_20261225.zip",
+    "archive_sha256": "50315c220b7b994b91a1c9bb61376efabe53f62d9d9499876f747d32aabee8a1",
+    "unchanged_files": {},
+    "archive_integrity": "PASS"
+  }
+]

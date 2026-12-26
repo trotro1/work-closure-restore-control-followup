@@ -1,0 +1,6 @@
+Work Closure follow-up — research pre-release draft-0.2.1, 27 December 2026 JST
+Shunjiro Ono, Independent Researcher, Japan.
+
+Uses author-owned materials from Work Closure E2 draft-0.2 (commit fb74415c8ea43b9b7a1c5a46c5a1f21532ca938b) and policy-history draft-0.2 (commit 3de02a06db08b622940d86732ea7190b82015ad5), including O1's earlier reciprocal-verification provenance. Original license and notice terms are preserved in source_evidence and tests/manifests. Newly authored materials are released under terms approved by the author on 27 December 2026 JST.
+
+Substantial AI assistance was used for analysis, implementation, execution, and writing. This research release makes no claim of W3C or other organizational adoption, endorsement, certification, production deployment or independent replay of the new cases.

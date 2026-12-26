@@ -1,0 +1,74 @@
+{
+  "visible": {
+    "scope": {
+      "work": "work-1",
+      "action": "synthetic-dispatch",
+      "epoch": "epoch-1"
+    },
+    "attempt": "attempt-current",
+    "nonce": "nonce-current",
+    "cutoff": 20,
+    "service": {
+      "attempt": "attempt-old",
+      "authority": "stands",
+      "scope": {
+        "action": "synthetic-dispatch",
+        "epoch": "epoch-1",
+        "work": "work-1"
+      }
+    },
+    "procedure": {
+      "spec": {
+        "name": "restore-v1",
+        "scope": "service-only"
+      },
+      "digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc"
+    },
+    "coverage": {
+      "tested_procedure_digest": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+      "dated": "2026-12-25",
+      "scope": {
+        "work": "work-1",
+        "action": "synthetic-dispatch",
+        "epoch": "epoch-1"
+      },
+      "channel_in_scope": true
+    },
+    "holder": {
+      "reachable": true,
+      "channel_complete": true,
+      "response": {
+        "attempt": "attempt-current",
+        "decision": "stands",
+        "nonce": "nonce-current",
+        "scope": {
+          "action": "synthetic-dispatch",
+          "epoch": "epoch-1",
+          "work": "work-1"
+        },
+        "tick": 20,
+        "verified": true
+      },
+      "receipt": null
+    }
+  },
+  "holder_id": "synthetic-holder-1",
+  "restore_config": {
+    "storage_map": "service-only-map-v1",
+    "holder_id": "synthetic-holder-1"
+  },
+  "certificate": {
+    "holder_id": "synthetic-holder-1",
+    "scope": {
+      "work": "work-1",
+      "action": "synthetic-dispatch",
+      "epoch": "epoch-1"
+    },
+    "procedure_sha256": "488af1ec7ba2bf8dae73317eea4c90aebf887e82ef3cdb17d59e2f59a8770abc",
+    "restore_config_sha256": "526ade6835b465fb8ae801483cec8fea7be18efd0722f61f1e5531900a974c66",
+    "tested_at": "2026-12-25",
+    "valid_until": "2026-12-27",
+    "result": "fail",
+    "verified": true
+  }
+}

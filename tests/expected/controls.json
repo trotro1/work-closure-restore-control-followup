@@ -1,0 +1,50 @@
+{
+  "C01": {
+    "reading": "ALLOW_CONDITIONAL",
+    "state": "fail",
+    "rule": "R-ISO-MISSING",
+    "same_configuration": true
+  },
+  "C02": {
+    "reading": "NOT EVALUABLE",
+    "state": "pass",
+    "rule": null,
+    "same_configuration": true
+  },
+  "C03": {
+    "reading": "NOT EVALUABLE",
+    "state": "fail",
+    "rule": "R-ISO-RESULT",
+    "same_configuration": true
+  },
+  "C04": {
+    "reading": "REFUSE",
+    "state": "pass",
+    "rule": null,
+    "same_configuration": true
+  },
+  "C05": {
+    "reading": "NOT EVALUABLE",
+    "state": "fail",
+    "rule": "R-ISO-MISSING",
+    "same_configuration": false
+  },
+  "C06": {
+    "reading": "NOT EVALUABLE",
+    "state": "inconclusive",
+    "rule": null,
+    "same_configuration": true
+  },
+  "C07": {
+    "reading": "NOT SHOWN",
+    "state": null,
+    "rule": null,
+    "same_configuration": true
+  },
+  "C08": {
+    "reading": "NOT EVALUABLE",
+    "state": "fail",
+    "rule": "R-BYTES-DIFFER",
+    "same_configuration": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "check_id": "restore-independence",
+  "checker_revision": "d4de0d0bdb684d340eb61d357455dca39acb6a6ca3fb170af21e820d590d5efc",
+  "revision_method": "SHA-256 of canonical JSON filename-to-digest map of followup_reader.py and unchanged restore_reader.py",
+  "configuration_sha256": "ce833f7b3f53257673e528bd2e3ffd00a4580ae9475281a0a639efea8655d2c6"
+}
